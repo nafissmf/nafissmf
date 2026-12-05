@@ -19,7 +19,7 @@
 
 </div>
 
-<!-- <img src="https://raw.githubusercontent.com/nafissmf/nafissmf/main/assets/divider.svg" width="100%" alt=""/>   -->
+<img src="https://raw.githubusercontent.com/nafissmf/nafissmf/main/assets/divider.svg" width="100%" alt=""/> 
 
 ## ✨ About
 
